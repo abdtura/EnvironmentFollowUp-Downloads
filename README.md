@@ -1,6 +1,6 @@
 # نظام المتابعة لويندوز
 
-[تحميل نسخة ويندوز المستقلة 3.2.8 (x64)](https://github.com/abdtura/EnvironmentFollowUp-Downloads/releases/download/windows-v3.2.8/FollowUpSystem_Setup_v3.2.8_Offline_Desktop.exe)
+[تحميل نسخة ويندوز المستقلة 3.2.9 (x64)](https://github.com/abdtura/EnvironmentFollowUp-Downloads/releases/download/windows-v3.2.9/FollowUpSystem_Setup_v3.2.9_Offline_Desktop.exe)
 
 اضغط رابط التحميل ثم افتح ملف التثبيت واتبع التعليمات. لا يحتاج التنزيل إلى حساب GitHub أو Microsoft. هذه النسخة مستقلة عن Microsoft Store، وتُحدّث يدوياً.
 
@@ -10,4 +10,4 @@
 
 **SHA-256**
 
-    8CD45048E979FBC084993E3D9317D93FFA7F96599BA61536BCE845BADD96911C
+    2ABBD15B96DB0265052B8F31C6772B21A782108FEC95AE5FC2A4CF167D7FA8D4
